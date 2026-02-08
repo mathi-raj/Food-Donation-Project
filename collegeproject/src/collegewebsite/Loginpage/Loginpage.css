@@ -1,0 +1,63 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.loginimage{
+    background-image: url("../src/assets/image/img6.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    width: 100vw;
+    margin-top: -4px;
+    /* opacity: 0.8; */
+}
+.login{
+     /* border: 2px solid red; */
+    height: 26.5rem;
+    width: 29rem;
+    margin-left: 90px;
+    /* margin-top:1rem; */
+    background-color: white;
+    border-radius: 18px;
+    position: relative;
+    top: 7rem;
+}
+.Sub_heading01{
+    color: black;
+    position: relative;
+    top: 3rem;
+    font-size: 34px;
+    margin-left: 12rem;
+    font-weight: bold;
+}
+.loginform{
+    /* border: 2px solid red; */
+    margin-left: 2.6rem;
+    margin-top: 7rem;
+}
+.loginform input{
+    height: 2.5rem;
+    width: 24rem;
+    border: 1px solid rgb(141, 138, 138,0.2);
+    border-radius: 9px;
+    font-size: 17px;
+    text-indent: 2rem;
+    background-color: rgb(141, 138, 138,0.2);
+}
+.logbut{
+    height: 2.6rem;
+    width: 7.5rem;
+    margin-left: 11rem;
+    margin-top: 3rem;
+    background-color: red;
+    border-radius: 20px;
+    font-size: 18px;
+    color: white;
+    font-weight: bold;
+    border: 2px solid red;
+}
+.logbut:hover{
+    background-color: rgba(254, 17, 17, 0.8);
+
+}

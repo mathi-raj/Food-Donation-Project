@@ -1,0 +1,47 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.Getstartimage{
+    background-image: url("../src/assets/image/img6.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    width: 100vw;
+    margin-top: -4px;
+    /* opacity: 0.8; */
+}
+.startbutton{
+    height: 2.6rem;
+    width: 8rem;
+    margin-left: 18rem;
+    margin-top: 25rem;
+    background-color: red;
+    border-radius: 20px;
+    font-size: 18px;
+    color: white;
+    font-weight: bold;
+    border: 2px solid red;
+}
+.startbutton:hover{
+    background-color: rgba(254, 17, 17, 0.8);
+}
+.startpara{
+    height: 9rem;
+    width: 46rem;
+    /* padding: 5px; */
+    padding-top: 9px;
+    padding-left: 9px;
+    border-radius: 12px;
+    /* border: 2px solid red; */
+    position: relative;
+    font-size: 17px;
+    top: 22rem;
+    left: 3rem;
+    color: black;    
+    font-weight: 900;
+    /* background-color: rgb(43, 41, 41,0.3); */
+    background-color: rgb(242, 239, 239,0.2);
+
+}

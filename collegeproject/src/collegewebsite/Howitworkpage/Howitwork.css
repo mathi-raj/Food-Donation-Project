@@ -1,0 +1,27 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.workbuttons{
+    display: flex;
+    justify-content: space-around;
+    border: 2px solid rgb(171, 166, 166);
+    background-color: rgb(242, 239, 239,0.5);
+
+    font-size: 27px;
+    
+}
+.workbuttons p{
+    /* border: 2px solid black; */
+    padding: 20px;
+    background-color: rgb(242, 239, 239,0.5);
+    /* height: 3rem; */
+    /* font-weight: bold; */
+    border-radius: 10px;
+    width: 40%;
+    text-align: center;
+}
+ .para1:hover{
+    border-bottom: 3px solid orangered;
+    background-color: antiquewhite;
+}

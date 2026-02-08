@@ -1,0 +1,102 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.aboutpage{
+   color: black;
+   display: flex;
+}
+#abtimg{
+    height: 29rem;
+    width: 44rem;
+    margin-top: 3rem;
+    margin-left: 3rem;
+    border-radius: 25px;
+}
+.abtpara1{
+    /* border: 2px solid black; */
+    margin-top: 3rem;
+    margin-left: 2rem;
+    font-size: 24px;
+    line-height: 2.5rem;
+    width: 44rem;
+    color: rgb(94, 21, 21);
+}
+.abtpara1 p{
+    margin: 10px;
+}
+.abtmission{
+    /* border: 2px solid black; */
+    margin-top: 2rem;
+    font-size: 24px;
+}
+.abtmission p{
+     font-size: 24px;
+    line-height: 2.5rem;
+    margin-left: 12rem;
+    margin-top: 1rem;
+    width: 76rem;
+    color: rgb(94, 21, 21);
+}
+.abtmission h2{
+    margin-left: 3rem;
+}
+.abtmission ul{
+    margin-left: 10rem;
+    margin-top: 1.5rem;
+    line-height: 2.5rem;
+    color: rgb(94, 21, 21);
+}
+.abtmis{
+    display: flex;
+    /* border: 2px solid red; */
+}
+.abtmission2{
+    margin-left: -30rem;
+    font-size: 24px;
+    margin-top: 2rem;
+}
+.abtmission2 h2{
+    margin-left: 3rem;
+}
+.abtmission2 ul{
+    /* margin-left: 10rem; */
+    margin-top: 1.5rem;
+    line-height: 2.5rem;
+    color: rgb(94, 21, 21);
+}
+.abtmissionvalues{
+     margin-top: 2rem;
+    font-size: 24px;
+}
+.abtmissionvalues ul{
+     margin-top: 1.5rem;
+    line-height: 2.5rem;
+    color: rgb(94, 21, 21);
+    margin-left: 10rem;
+}
+.abtmissionvalues h2{
+    margin-left: 3rem;
+
+}
+.cake-item img {
+      width: 280px;
+      height: 230px;
+      object-fit: cover;
+      /* margin: 0 auto; */
+      margin: 2rem;
+      display: block;
+    }
+    .carousel-wrapper {
+      position: relative;
+    }
+    .car02{
+       margin-top: 4rem;
+       margin-left: 5rem;
+       /* border: 2px solid red; */
+       width: 85rem;
+       height: 19rem;
+    }
+    #carousel-scroll{
+        display: flex;
+    }

@@ -1,0 +1,42 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.dashboard{
+    display: flex;
+    border: 2px solid black;
+    height: 6rem;
+    border-bottom: 4px solid green;
+}
+#logo{
+    height: 5rem;
+    width: 5rem;
+    border-radius: 5rem;
+    margin-left: 7rem;
+    margin-top: 7px;
+}
+.dashboard h2{
+    margin-left: 2.8rem;
+    margin-top: 1.3rem;
+    font-size: 40px;
+    color: rgb(17, 17, 109);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.dashpage{
+    display: flex;
+   align-items: center;
+   font-size: 23px;
+   font-weight: bold;
+   margin-left: 12rem;
+   margin-top: 6px;
+   cursor: pointer;
+}   
+.dashboard p:hover{
+    color: rgb(0, 114, 0);
+    /* text-decoration: underline; */
+}
+.dashpage p{
+    padding-right: 40px;
+    margin: 1.5rem;
+    height: 2rem;
+}

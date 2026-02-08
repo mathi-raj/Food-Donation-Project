@@ -1,0 +1,106 @@
+*{
+    margin:0px;
+    padding: 0px;
+}
+.image3{
+    background-image: url("../src/assets/image/img3.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height:39rem;
+    width: 100%;    
+}
+.hompagepara{
+    /* margin-top: -35rem; */
+    position: relative;
+    top: 5rem;
+    display: flex;
+    margin-left: 4rem;
+    font-size: 27px;
+    font-weight: bold;
+}
+.hompagepara h1{
+    /* background-color: rgb(105, 100, 100,0.4); */
+    background-color: rgb(231, 226, 220,0.4);
+    height: 4rem;
+    padding: 6px;
+    border-radius: 5px;
+}
+.head1{
+    color: rgb(121, 22, 22);
+    background-color: rgb(231, 226, 220,0.4);
+}
+.head2{
+    color: rgb(34, 5, 120);
+}
+.homepagepara1{
+    /* color: rgb(24, 3, 3); */
+    color: rgb(45, 47, 4);
+    font-weight: 900;
+    font-size: 20px;
+    width: 47%;
+    text-indent: 9px;
+    border-radius: 8px;
+    margin-left: 13rem;
+    margin-top: 5.5rem;
+    background-color: rgb(231, 226, 220,0.4);
+}
+.divcontainer h4{
+    background-color:rgb(248, 236, 236,0.9);
+    border: 2px solid rgb(248, 236, 236,0.9);
+    border-radius: 17px;
+    height: 23rem;
+    width: 60%;
+    margin-left: 20rem;
+    margin-top: 3rem;
+}
+.divpara{
+    background-color: rgb(138, 135, 135,0.5);
+    height: 3rem;
+    width: 53%;
+    margin-left: 23.5rem;
+    margin-top: -22rem;
+    border-radius: 13px;
+}
+.divpara1{
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+    top: 8px;
+    font-size: 19px;
+    font-weight: bold;
+}
+.divimages{
+    background-color: white;
+    height: 14rem;
+    width: 55%;
+    margin-left: 22.5rem;
+    margin-top: 1.8rem;
+    border-radius: 18px;
+}
+.carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0px;
+}
+
+.carousel-image {
+    margin-top: 13px;
+    margin-left: -26rem;
+  width: 400px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.carousel-image2 {
+    margin-top:-12.6rem;
+    margin-left: 26rem;
+  width: 400px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.carbut{
+    margin-top: -13rem;
+}
+
